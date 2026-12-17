@@ -43,7 +43,7 @@ $ ./setup.sh --host --pod lab --tenant ops --non-interactive      # scripted bar
 
 ## 2. Attach to your office
 
-Every interactive agent gets its own `tmux` window, isolated working directory, and per-agent git identity (`<agent>` / `<agent>@h-mesh.invalid`).
+Every interactive agent gets its own `tmux` window, isolated working directory, and per-agent git identity (`<agent>` / `116771890+h-network@users.noreply.github.com`).
 
 ```console
 # Container office (generated per pod/tenant):
